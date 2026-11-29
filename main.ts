@@ -2703,7 +2703,7 @@ function buildBroadsheet(): Canvas2D {
   });
   font.drawText(
     c,
-    'RTVE poll: Spain right near 176 as turnout jumps \u00b7 Swiss ease arms ban for 36 allies \u00b7 Hormuz tankers ablaze',
+    'RTVE poll: Spain right near 176 as turnout jumps \u00b7 Swiss ease arms ban for 36 allies \u00b7 IRGC: Hormuz tankers ablaze',
     WIDTH * 0.5,
     76,
     11.0,
