@@ -2237,7 +2237,7 @@ const HERO_STORIES: readonly IllustratedStory[] = [
     city: 'HORMUZ',
     region: 'MID. EAST',
     topic: 'SHIPPING',
-    headline: 'Hormuz tankships ablaze in mines',
+    headline: 'IRGC claims Hormuz tankships hit in mines',
     line: 'IRGC claims 2 hit; Iran says US hit Sirik boat. (Press TV, JMIC)',
     why: 'JMIC logs 17 tankers struck since Nov 1',
     statBadge: '2 TANKERS',
@@ -2280,7 +2280,7 @@ const GRID_STORIES: readonly IllustratedStory[] = [
   },
   {
     num: 6,
-    city: 'VIENNA',
+    city: 'OPEC+',
     region: 'GLOBAL',
     topic: 'ENERGY',
     headline: 'OPEC+ freezes 2027 quotas',
@@ -2326,7 +2326,7 @@ const GRID_STORIES: readonly IllustratedStory[] = [
     region: 'RUS/UKR',
     topic: 'WAR',
     headline: 'Dnipro hit; Kyiv curbs leaks',
-    line: 'Drone fires 12-15th fls; press ban signed. (Guard.)',
+    line: 'Drone fires upper floors; 6-yr-old hurt, decree. (Guard.)',
     statBadge: 'DECREE',
     badgeColor: hex('#991B1B'),
     sure: 'CONFIRMED',
@@ -2336,7 +2336,7 @@ const GRID_STORIES: readonly IllustratedStory[] = [
   },
   {
     num: 10,
-    city: 'RIYADH',
+    city: 'JEDDAH',
     region: 'MID. EAST',
     topic: 'DEFENSE',
     headline: 'Jeddah threat; Pak. troops sent',
@@ -2735,8 +2735,8 @@ function buildBroadsheet(): Canvas2D {
     ['03:53', 'China LM-6C'],
     ['11:00', 'Swiss 54.3%'],
     ['15:47', 'Cygnus XL'],
-    ['17:00', 'Qatar GP'],
-    ['18:00', 'Spain 68.15%'],
+    ['16:00', 'Qatar GP'],
+    ['17:00', 'Spain 68.15%'],
     ['19:00', 'RTVE exit poll'],
   ];
   let ux = 114;
